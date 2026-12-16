@@ -1,1 +1,9 @@
+A Linux Package Manager is a tool used to install, update, upgrade, configure, and remove software packages in a Linux operating system.
+As a Linux System Administrator or DevOps Engineer, understanding package management is essential for server maintenance, application deployment, security patching, and troubleshooting.
 
+###Types of Linux Package Managers
+
+1. APT / DPKG  -->   Debian, Ubuntu, Linux Mint
+2. YUM / DNF / RPM  --> RHEL, CentOS, Rocky Linux, AlmaLinux, Fedora
+3. Zypper / RPM  -->  SUSE Linux Enterprise, openSUSE
+4.  Pacman  -->  Arch Linux, Manjaro
