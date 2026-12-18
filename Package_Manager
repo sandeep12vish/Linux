@@ -7,3 +7,18 @@ As a Linux System Administrator or DevOps Engineer, understanding package manage
 2. YUM / DNF / RPM  --> RHEL, CentOS, Rocky Linux, AlmaLinux, Fedora
 3. Zypper / RPM  -->  SUSE Linux Enterprise, openSUSE
 4.  Pacman  -->  Arch Linux, Manjaro
+
+
+Essential commands
+Command	                    Description
+sudo apt update	          Refresh package repository information
+sudo apt upgrade	        Upgrade installed packages
+sudo apt full-upgrade	    Upgrade with dependency changes
+sudo apt install nginx	   Install Nginx
+sudo apt remove nginx	    Remove Nginx
+sudo apt purge nginx	    Remove package and system configuration
+sudo apt autoremove    	  Remove unused dependencies
+sudo apt clean	Clear     downloaded package cache
+sudo apt search nginx	    Search for packages
+sudo apt show nginx	      Display package information
+apt list --installed	    List installed packages
