@@ -8,17 +8,51 @@ As a Linux System Administrator or DevOps Engineer, understanding package manage
 3. Zypper / RPM  -->  SUSE Linux Enterprise, openSUSE
 4.  Pacman  -->  Arch Linux, Manjaro
 
-
+1. APT Package Manager (Ubuntu/Debian) / APT stands for Advanced Package Tool.
 Essential commands
 Command	                    Description
-sudo apt update	          Refresh package repository information
-sudo apt upgrade	        Upgrade installed packages
-sudo apt full-upgrade	    Upgrade with dependency changes
-sudo apt install nginx	   Install Nginx
-sudo apt remove nginx	    Remove Nginx
-sudo apt purge nginx	    Remove package and system configuration
-sudo apt autoremove    	  Remove unused dependencies
-sudo apt clean	Clear     downloaded package cache
-sudo apt search nginx	    Search for packages
-sudo apt show nginx	      Display package information
-apt list --installed	    List installed packages
+-------------------------------------------------------------------
+- sudo apt update	          Refresh package repository information
+- sudo apt upgrade	        Upgrade installed packages
+- sudo apt full-upgrade	    Upgrade with dependency changes
+- sudo apt install nginx	   Install Nginx
+- sudo apt remove nginx	    Remove Nginx
+- sudo apt purge nginx	    Remove package and system configuration
+- sudo apt autoremove    	  Remove unused dependencies
+- sudo apt clean	Clear     downloaded package cache
+- sudo apt search nginx	    Search for packages
+- sudo apt show nginx	      Display package information
+- apt list --installed	    List installed packages
+
+3. YUM Package Manager (RHEL/CentOS)
+YUM stands for Yellowdog Updater Modified.
+Essential commands
+Command	              Description
+---------------------------------------
+- yum check-update	    Check available updates
+- yum update	          Update packages
+- yum install nginx	    Install Nginx
+- yum remove nginx	    Remove Nginx
+- yum search nginx	    Search packages
+- yum info nginx	      Package information
+- yum list installed	  List installed packages
+- yum clean all	         Clear cache
+- yum history	          Show transaction history
+- yum repolist	        List configured repositories
+
+4. DNF Package Manager (Modern RHEL)
+DNF stands for Dandified YUM.
+
+It is the successor to YUM and is used in modern Fedora and RHEL-based distributions.
+Command	                  Description
+------------------------------------------------------------
+- dnf check-update	      Check updates
+- dnf update	            Update packages
+- dnf install nginx	      Install Nginx
+- dnf remove nginx	      Remove Nginx
+- dnf search nginx	      Search packages
+- dnf info nginx	        Package information
+- dnf list installed	    Installed packages
+- dnf history	            Transaction history
+- dnf repolist	          Repository information
+- dnf provides /path/file	 Find package providing a file
