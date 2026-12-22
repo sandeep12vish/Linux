@@ -56,3 +56,21 @@ Command	                  Description
 - dnf history	            Transaction history
 - dnf repolist	          Repository information
 - dnf provides /path/file	 Find package providing a file
+
+5. RPM Package Manager
+RPM stands for Red Hat Package Manager.
+
+RPM works directly with .rpm package files.
+
+Unlike DNF or YUM, RPM does not automatically resolve and download dependencies from repositories.
+Command	                  Description
+-------------------------------------------------------------------------------------
+rpm -ivh package.rpm	  Install package
+rpm -Uvh package.rpm	  Upgrade package
+rpm -e package-name	    Remove package
+rpm -qa	List all         installed packages
+rpm -qi nginx	Package     information
+rpm -ql nginx	            List package files
+rpm -qf /path/file	      Find owning package
+rpm -V nginx	            Verify installed package
+
