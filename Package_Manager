@@ -74,3 +74,26 @@ rpm -ql nginx	            List package files
 rpm -qf /path/file	      Find owning package
 rpm -V nginx	            Verify installed package
 
+
+6. Zypper Package Manager (SUSE)
+Command	                      Description
+------------------------------------------------------
+zypper refresh	              Refresh repositories
+zypper update	                Update packages
+zypper install nginx	        Install package
+zypper remove nginx	          Remove package
+zypper search nginx	          Search package
+zypper info nginx	            Package information
+zypper repos	                List repositories
+
+
+7. Pacman Package Manager (Arch Linux)
+Command	                        Description
+--------------------------------------------------------------
+pacman -Syu	                  Synchronize and upgrade
+pacman -S nginx	              Install package
+pacman -R nginx	              Remove package
+pacman -Ss nginx	            Search packages
+pacman -Qi nginx	            Package information
+pacman -Q	List                 installed packages
+pacman -Sc	                  Clean package cache
